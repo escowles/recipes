@@ -2,9 +2,9 @@
 layout: post
 title: garlic machego mashed potatoes
 date: 2023-10-30 12:36:24 -0400
-last_modified_at: 2023-10-30 12:43:18 -0400
+last_modified_at: 2026-11-29T09:34:55 -0500
 category: sides
-tags: potato garlic cheese dairy vegetarian
+tags: potatoes garlic cheese dairy vegetarian
 status: confirmed
 ---
 

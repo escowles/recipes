@@ -2,9 +2,9 @@
 layout: post
 title: baked latkes
 date: 2024-12-25 10:46:20 -0500
-last_modified_at: 2026-02-17T16:26:49 -0500
+last_modified_at: 2026-11-29T09:34:55 -0500
 category: main
-tags: potato jewish vegetarian food52
+tags: potatoes jewish vegetarian food52
 status: confirmed
 ---
 
