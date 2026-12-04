@@ -2,9 +2,9 @@
 layout: post
 title: shrimp in purgatory
 date: 2026-12-04 17:30:45 -0500
-last_modified_at: 2026-12-04T17:32:46 -0500
+last_modified_at: 2026-12-04T17:38:25 -0500
 category: main
-tags: crockpot nytimes shrimp italian
+tags: crockpot nytimes seafood shrimp italian
 status: confirmed
 ---
 
