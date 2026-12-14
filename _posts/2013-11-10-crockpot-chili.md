@@ -2,7 +2,7 @@
 layout: post
 title: Crockpot Chili
 date: 2013-11-10 10:10:52 -0500
-last_modified_at: 2026-02-17T16:26:48 -0500
+last_modified_at: 2026-12-14T07:10:20 -0500
 category: main
 tags: meat mexican crockpot beans beef favorite longish
 status: confirmed
@@ -15,13 +15,21 @@ status: confirmed
 1 can (15 oz.) refried beans  
 1 tbsp. brown sugar (optional)  
 1 1/2 tsp. salt  
-1 tsp. chile powder (e.g. jalapeno or new mexico)  
-1/2 tsp. cumin  
+4 tsp. chili powder (recipe below)  
 1/4 tsp. black pepper  
   
 * brown beef, with onion and peppers and add to crockpot.
 * add remaining ingredients to crockpot and cook on low for 8 hours,
   stirring occasionally.
+
+## chili powder
+
+1 tsp. chipotle powder  
+1 tsp. paprika  
+1 tsp. cumin  
+1/2 tsp. oregano  
+1/4 tsp. onion powder  
+1/4 tsp. garlic powder  
 
 ## stovetop version:
 
