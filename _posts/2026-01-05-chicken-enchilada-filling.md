@@ -2,7 +2,7 @@
 layout: post
 title: chicken enchilada filling
 date: 2026-01-05 10:10:33 -0500
-last_modified_at: 
+last_modified_at: 2026-12-23T15:20:06 -0500
 category: main
 tags: meat chicken mexican
 status: confirmed
@@ -32,3 +32,10 @@ source: Copycat Restaurant Favorites, p. 141 and
 01/05/2026: made enchiladas with a can of cream of chicken soup, and they were great, 
 but they ahd a little more liquid than i would like. so i found a recipe for making
 cream of chicken soup and think i'll try this combination next time.
+
+12/20/2026: made enchiladas last night, re-using the stock from the pulled chicken to make the
+sauce and filling:
+* 3 cups chicken stock for [pulled chicken]({{ site.baseurl }}{% post_url 2011-08-01-pulled-chicken %})
+* used the enriched stock for [enchilada sauce]({{ site.baseurl }}{% post_url 2014-02-22-enchilada-sauce-new-mexico %})
+* used the last 1/2 cup of stock to make the roux for [enchilada filling]({{ site.baseurl }}{% post_url 2026-01-05-chicken-enchilada-filling %})
+
